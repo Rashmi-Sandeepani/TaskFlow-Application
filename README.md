@@ -8,8 +8,8 @@ TaskFlow is a full-stack personal task and project management web application bu
 
 ### Public Pages (No Login Required)
 - **Landing Page (`/`):** Short introduction to TaskFlow with **Login** and **Sign Up** buttons.
-- **Sign Up (`/signup`):** Register with Name, Email, Password, and Confirm Password—includes field validation, password visibility toggle (eye icon), and redirects you to the Login page after creating your account.
-- **Login (`/login`):** Sign in with Email and Password, includes password visibility toggle (eye icon) and clear error messages when details are wrong.
+- **Sign Up (`/signup`):** Register with Name, Email, Password, and Confirm Password—includes field validation, redirects you to the Login page after creating your account.
+- **Login (`/login`):** Sign in with Email and Password, clear error messages when details are wrong.
 
 ### Protected Pages (Login Required)
 - **Dashboard (`/dashboard`):** Live summary cards (**Total Tasks**, **Completed**, **Overdue**, **Due Today**) plus a **Recent Tasks** list.
@@ -18,7 +18,7 @@ TaskFlow is a full-stack personal task and project management web application bu
   - Create, edit, and delete **Tasks** with title, description, project, status (`To Do`, `In Progress`, `Done`), priority (`Low`, `Medium`, `High`), and due date.
   - Search tasks by keyword and filter by **Status**, **Priority**, or **Project** (or click **All Tasks** to reset filters).
   - Switch between **List View** and an interactive **Drag-and-Drop Kanban View** (`To Do` / `In Progress` / `Done`).
-- **Profile (`/profile`):** Update your name and email, change your password (with password visibility toggles), or permanently delete your account.
+- **Profile (`/profile`):** Update your name and email, change your password, or permanently delete your account.
 
 ---
 
